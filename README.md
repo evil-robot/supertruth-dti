@@ -43,7 +43,9 @@ Think of it as the FICO score for health data.
 - [`paper.md`](paper.md) — Full manuscript (Markdown source)
 - [`paper.html`](paper.html) — Rendered HTML version
 
-**Preprint:** Available on Zenodo — DOI to be added upon publication.
+**Preprint:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19601616.svg)](https://doi.org/10.5281/zenodo.19601616)
+
+> Snyder, J. A. (2026). The Data Trust Index: A Multidimensional Framework for Evaluating Health Data Integrity in AI Systems. *Zenodo*. https://doi.org/10.5281/zenodo.19601616
 
 ---
 
